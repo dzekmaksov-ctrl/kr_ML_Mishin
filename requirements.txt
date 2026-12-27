@@ -1,7 +1,9 @@
-ultralytics
+--extra-index-url https://download.pytorch.org/whl/cpu
 fastapi
-uvicorn[standard]
+uvicorn
 python-multipart
 pillow
 numpy
 opencv-python-headless
+torch
+ultralytics
